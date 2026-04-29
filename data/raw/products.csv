@@ -1,0 +1,11 @@
+product_id,product_name,price,is_subscription
+1,Protein,17.41,True
+2,Vitamins,93.67,False
+3,Yoga Plan,54.7,False
+4,Meditation App,61.18,True
+5,Fitness Coaching,77.63,True
+6,Sleep Aid,56.31,True
+7,Detox Kit,20.86,True
+8,Energy Booster,20.36,False
+9,Skin Care Pack,77.11,True
+10,Mental Wellness Course,89.95,False
